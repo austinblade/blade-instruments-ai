@@ -6,6 +6,7 @@ export default defineConfig({
     compatibilityDate: '2026-12-01',
     compatibilityFlags: ['nodejs_compat'],
     entrypoint: '@tanstack/react-start/server-entry',
+    // A custom domain: Cloudflare keeps its DNS record and certificate.
+    domains: ['ai.bladeinstruments.com'],
   },
-  // Custom domain: add routing here once the domain is decided.
 })
