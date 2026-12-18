@@ -1,0 +1,8 @@
+node_modules
+dist
+.cloudflare
+.wrangler
+.tanstack
+.DS_Store
+*.log
+.env*

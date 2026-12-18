@@ -1,0 +1,193 @@
+/* Blade Instruments standards: the locked theme, base and document styles.
+   Shipped by the "standards" registry item from blade-instruments-ui
+   (src/styles/blade-instruments/index.css). Reinstall it to update; don't edit. */
+@import './tokens.css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* The notch: a single 4px step cut from the top-right corner.
+   Only for objects you can pick up and the one primary action in a view. */
+@utility notch {
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--notch)) 0,
+    calc(100% - var(--notch)) var(--notch),
+    100% var(--notch),
+    100% 100%,
+    0 100%
+  );
+}
+
+/* Keeps the plate's pixel art sharp when it is scaled up. */
+@utility pixelated {
+  image-rendering: pixelated;
+}
+
+/* The wordmark's full stop: one vermilion square, sized in em so it follows
+   whatever size the wordmark is set at. */
+@utility maker-pixel {
+  display: inline-block;
+  width: 0.2em;
+  height: 0.2em;
+  margin-left: 0.1em;
+  background: var(--vermilion);
+}
+
+:root {
+  --code-foreground: var(--ink);
+  --code-background: var(--paper-well);
+  --code-token-comment: var(--graphite);
+  --code-token-keyword: var(--vermilion);
+  --code-token-string: var(--indigo);
+  --code-token-string-expression: var(--indigo);
+  --code-token-constant: var(--indigo);
+  --code-token-function: var(--ink);
+  --code-token-parameter: var(--ink);
+  --code-token-punctuation: var(--graphite);
+  --code-token-link: var(--indigo);
+}
+.dark {
+  --code-token-string: var(--celadon);
+  --code-token-string-expression: var(--celadon);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-background text-foreground font-sans text-body;
+  }
+  ::selection {
+    background: var(--highlight);
+    color: var(--ink);
+  }
+  :focus-visible {
+    outline: 1px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Long-form documentation set in the interface face. */
+@layer components {
+  .doc {
+    @apply text-body text-foreground;
+  }
+  .doc > * + * {
+    margin-top: var(--space-4);
+  }
+  .doc h2 {
+    @apply text-heading scroll-mt-24;
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--rule);
+  }
+  .doc h3 {
+    @apply text-subhead scroll-mt-24;
+    margin-top: var(--space-7);
+  }
+  .doc h2 + *,
+  .doc h3 + * {
+    margin-top: var(--space-3);
+  }
+  .doc p,
+  .doc li {
+    max-width: 68ch;
+  }
+  .doc ul {
+    list-style: none;
+    padding: 0;
+  }
+  .doc ul > li {
+    position: relative;
+    padding-left: var(--space-5);
+  }
+  .doc ul > li + li {
+    margin-top: var(--space-2);
+  }
+  .doc ul > li::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 10px;
+    width: 4px;
+    height: 4px;
+    background: var(--graphite);
+  }
+  .doc ol {
+    list-style: decimal;
+    padding-left: var(--space-5);
+  }
+  .doc ol > li + li {
+    margin-top: var(--space-2);
+  }
+  .doc ol > li::marker {
+    font-family: var(--font-pixel);
+    color: var(--graphite);
+  }
+  .doc strong {
+    font-weight: 500;
+  }
+  .doc a {
+    color: var(--indigo);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .doc blockquote {
+    border-left: 1px solid var(--rule);
+    padding-left: var(--space-4);
+    color: var(--foreground);
+  }
+  .doc :not(pre) > code {
+    @apply font-mono;
+    font-size: 0.875em;
+    background: var(--paper-well);
+    padding: 1px 4px;
+  }
+  .doc pre {
+    @apply font-mono text-code;
+    background: var(--paper-well) !important;
+    padding: var(--space-4);
+    overflow-x: auto;
+  }
+  .doc table {
+    width: 100%;
+    border-collapse: collapse;
+    @apply text-small;
+  }
+  .doc th {
+    @apply font-pixel text-pixel-label uppercase text-muted-foreground;
+    text-align: left;
+    padding: var(--space-2) var(--space-3) var(--space-2) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  /* Catalog numbers and tokens in a table never break at their hyphen. */
+  .doc td code {
+    white-space: nowrap;
+  }
+  .doc td {
+    padding: var(--space-2) var(--space-3) var(--space-2) 0;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  .doc hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

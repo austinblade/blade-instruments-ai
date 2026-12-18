@@ -1,0 +1,41 @@
+[
+	{
+		"id": "rate-limiter-test-first",
+		"prompt": "Let's build the rate limiter test-first.",
+		"trigger": true
+	},
+	{
+		"id": "red-green-timezone",
+		"prompt": "Dates are parsing in the wrong timezone. Fix it red-green-refactor style.",
+		"trigger": true,
+		"note": "The literal phrase from the description."
+	},
+	{
+		"id": "checkout-integration",
+		"prompt": "Add integration tests for the checkout flow.",
+		"trigger": true
+	},
+	{
+		"id": "repro-then-fix",
+		"prompt": "Write a failing test that reproduces issue #88, then make it pass.",
+		"trigger": true,
+		"note": "Test-first without naming TDD."
+	},
+	{
+		"id": "run-suite",
+		"prompt": "Run the tests and tell me what fails.",
+		"trigger": false,
+		"note": "Running tests is not test-driven development."
+	},
+	{
+		"id": "ci-red",
+		"prompt": "Why is CI red on main?",
+		"trigger": false
+	},
+	{
+		"id": "tdd-description",
+		"prompt": "The tdd skill's description isn't triggering. Rewrite it.",
+		"trigger": false,
+		"note": "Editing a skill belongs to writing-for-agents, even though the prompt names tdd."
+	}
+]

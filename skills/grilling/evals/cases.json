@@ -1,0 +1,40 @@
+[
+	{
+		"id": "grill-migration",
+		"prompt": "Grill me on this migration plan.",
+		"trigger": true,
+		"note": "The trigger word."
+	},
+	{
+		"id": "poke-holes",
+		"prompt": "Here's my plan to rewrite the auth layer in Rust. Poke holes in it, and don't go easy.",
+		"trigger": true
+	},
+	{
+		"id": "stress-test-pricing",
+		"prompt": "Stress-test my thinking on these three pricing tiers.",
+		"trigger": true
+	},
+	{
+		"id": "interview-until-clear",
+		"prompt": "Interview me about this feature until we have a design we both believe in.",
+		"trigger": true
+	},
+	{
+		"id": "grilled-salmon",
+		"prompt": "What's a good marinade for grilled salmon?",
+		"trigger": false,
+		"note": "Word trap."
+	},
+	{
+		"id": "quick-opinion",
+		"prompt": "Quick yes or no: is Redis fine for a session cache?",
+		"trigger": false,
+		"note": "Wants an answer, not an interview."
+	},
+	{
+		"id": "summarize-plan",
+		"prompt": "Summarize the plan we just agreed on.",
+		"trigger": false
+	}
+]

@@ -1,0 +1,10 @@
+# Blade Instruments AI
+
+> Skills for coding agents, in the Agent Skills format (SKILL.md). Install one into a project with
+> `npx skills add https://ai.bladeinstruments.com --skill <name>`.
+
+## Skills
+
+- [grilling](https://ai.bladeinstruments.com/skills/grilling): Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+- [tdd](https://ai.bladeinstruments.com/skills/tdd): Test-driven development — the red → green loop and what makes a keepable test. Use when building a feature or fixing a bug test-first, mentions "red-green-refactor", or when writing integration tests.
+- [writing-for-agents](https://ai.bladeinstruments.com/skills/writing-for-agents): Write and prune documents agents read. Use when creating or editing a skill, an AGENT.md, an AGENTS.md or CLAUDE.md, or any description or pointer an agent reads.

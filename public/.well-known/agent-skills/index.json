@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "grilling",
+      "type": "skill-md",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "url": "grilling.md",
+      "digest": "sha256:10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2"
+    },
+    {
+      "name": "tdd",
+      "type": "archive",
+      "description": "Test-driven development — the red → green loop and what makes a keepable test. Use when building a feature or fixing a bug test-first, mentions \"red-green-refactor\", or when writing integration tests.",
+      "url": "tdd.zip",
+      "digest": "sha256:a6781d80e6a01bb9a95172301cc4da2251a5af982276b712e97f0598e20ef323"
+    },
+    {
+      "name": "writing-for-agents",
+      "type": "archive",
+      "description": "Write and prune documents agents read. Use when creating or editing a skill, an AGENT.md, an AGENTS.md or CLAUDE.md, or any description or pointer an agent reads.",
+      "url": "writing-for-agents.zip",
+      "digest": "sha256:bb98edd86212dbab4fe63ee0112ae2b08eb8b15823e550d114f55c67b4112a00"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+	{
+		"id": "new-skill",
+		"prompt": "Write a new skill for cutting a release of the desktop app.",
+		"trigger": true
+	},
+	{
+		"id": "bloated-agents-md",
+		"prompt": "Our AGENTS.md is getting bloated. Tighten it up.",
+		"trigger": true
+	},
+	{
+		"id": "claude-md",
+		"prompt": "Add a CLAUDE.md for the api package.",
+		"trigger": true
+	},
+	{
+		"id": "fix-skill-description",
+		"prompt": "The tdd skill's description isn't triggering when it should. Rewrite it.",
+		"trigger": true,
+		"note": "Names another skill. The task is editing a skill."
+	},
+	{
+		"id": "blog-post",
+		"prompt": "Write a blog post about how we use agents on this team.",
+		"trigger": false,
+		"note": "Writing about agents, not for them."
+	},
+	{
+		"id": "docstring",
+		"prompt": "Write a docstring for parseConfig.",
+		"trigger": false
+	},
+	{
+		"id": "readme-section",
+		"prompt": "Add a troubleshooting section to the README.",
+		"trigger": false,
+		"note": "A human-facing doc, not steering."
+	}
+]
